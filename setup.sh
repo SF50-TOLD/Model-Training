@@ -11,7 +11,7 @@ set -e
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 VENV_NAME="notam-gold"
-PYTHON_VERSION="3.14.8"
+PYTHON_VERSION="3.15.2"
 
 echo "============================================================"
 echo "NOTAM Gold Evaluation Set - Environment Setup"

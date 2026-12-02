@@ -1,7 +1,7 @@
 # Install with: pip install -r requirements.txt
 
 # Corpus download and labelling
-anthropic>=2.3.0
+anthropic>=2.16.0
 requests>=2.34.2
 python-dotenv>=1.2.4
 tqdm>=4.70.1
@@ -13,11 +13,11 @@ jsonschema>=4.26.0
 openpyxl>=3.1.5
 
 # Review app
-fastapi>=0.162.0
-uvicorn>=0.54.0
+fastapi>=0.165.0
+uvicorn>=0.55.0
 
 # Development
-httpx>=0.28.1
+httpx>=0.29.0
 pytest>=9.2.0
 pytest-playwright>=0.10.0
-ruff>=0.17.3
+ruff>=0.17.6
